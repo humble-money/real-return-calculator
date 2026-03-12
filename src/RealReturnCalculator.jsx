@@ -689,6 +689,30 @@ export default function RealReturnCalculator() {
           </div>
         )}
 
+        {/* Subscribe Form */}
+        <div
+          style={{
+            padding: "0 28px 28px",
+            borderTop: showResults ? `1px solid ${COLORS.rule}` : "none",
+            paddingTop: showResults ? 28 : 0,
+          }}
+        >
+          <iframe
+            src="https://subscribe-forms.beehiiv.com/7428b3c8-26a8-490c-94f4-fac54de59773"
+            frameBorder="0"
+            scrolling="no"
+            style={{
+              width: "100%",
+              height: 461,
+              margin: 0,
+              borderRadius: 0,
+              background: "transparent",
+              border: "none",
+              maxWidth: "100%",
+            }}
+          />
+        </div>
+
         {/* Footer */}
         <div
           style={{
